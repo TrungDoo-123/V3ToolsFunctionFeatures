@@ -1,13 +1,13 @@
 {
-  "version": 42,
+  "version": 43,
   "updatedAt": "2026-10-31",
   "features": [
     {
       "id": 1,
-      "featureName": "Thiết kế nút giao hàng loạt với V3Tools",
-      "commandName": "V_videothietkenutgiao",
-      "information": "Thiết kế nút giao hàng loạt với V3Tools",
-      "videoUrl": "https://youtu.be/TknuH76sIgc",
+      "featureName": "Tự động cập nhập điểm Point theo bề mặt",
+      "commandName": "V_POINTTOSURFACE",
+      "information": "V3-Khảo sát/Điểm Point/Tự động cập nhập điểm Point theo bề mặt",
+      "videoUrl": "https://youtu.be/JszZhs__zWs",
       "isVisible": true
     },
     {
@@ -20,3 +20,5 @@
     }
   ]
 }
+
+
