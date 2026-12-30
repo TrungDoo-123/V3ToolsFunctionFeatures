@@ -9,6 +9,14 @@
       "information": "Thiết kế nút giao hàng loạt với V3Tools",
       "videoUrl": "https://youtu.be/TknuH76sIgc",
       "isVisible": true
+    },
+    {
+    "id": 2,
+    "featureName": "Chỉnh sủa đường đỏ thiết kế",
+    "commandName": "V_CHINHSUADUONGDO",
+    "information": "V3-Giao thông/Trắc dọc/Chỉnh sửa đường đỏ thiết kế",
+    "videoUrl": "https://youtu.be/s34ACixIh8k",
+    "isVisible": true
     }
   ]
 }
